@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Asistente de despensa</title>
+<style>body{font:1.05rem/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1.5rem 1.2rem 4rem;color-scheme:light dark}h1{line-height:1.2}h2{margin-top:2.2rem;font-size:1.25rem}li{margin:.4rem 0}code{font-size:.95em}</style>
+</head>
+<body>
+<h1>Política de privacidad</h1>
+<p>Asistente de despensa · Vigente desde el 30 de diciembre de 2026</p>
+<p>Esta página dice qué datos usa el bot de Telegram Asistente de despensa, para qué, dónde quedan y cómo pedir que se borren.</p>
+<p><strong>Responsable:</strong> Edgardo Bolívar, Bogotá, Colombia. <strong>Contacto:</strong> ing.edgardobolivar+soportedespensa@gmail.com.</p>
+<h2>Qué guarda</h2>
+<ul>
+  <li><strong>De cada persona:</strong> el nombre que tiene en Telegram, sin el apellido, y su número interno de Telegram. No pide teléfono, correo ni dirección.</li>
+  <li><strong>De la casa:</strong> el nombre y el número del chat, quién lo administra y la zona horaria.</li>
+  <li><strong>De la despensa:</strong> productos, cantidades, compras, consumos, lista y recordatorios, con quién anotó cada cosa y cuándo.</li>
+  <li><strong>De uso:</strong> cuánto se gasta en inteligencia artificial cada mes.</li>
+  <li><strong>Si conectan Google Drive:</strong> el permiso que da Google, cifrado, y quién lo pidió. No sabe el correo ni el nombre de esa cuenta de Google.</li>
+</ul>
+<p>El bot no guarda la conversación. El texto de los últimos mensajes de cada persona queda en la memoria del programa y se usa por 30 minutos, para entender cosas como "y otra de esas". Se pierde al reiniciar. Cuando hace una pregunta, guarda lo que necesita para entender la respuesta y lo borra más o menos una hora después de que vence. Las notas de voz no se guardan. De cada mensaje queda solo su número, para no atenderlo dos veces y para saber de qué habla una respuesta.</p>
+<p>El registro técnico anota horas, tipos de evento y códigos de error. No lleva mensajes, nombres ni productos.</p>
+<h2>Para qué lo usa</h2>
+<p>Para llevar la despensa, contestar, enviar los recordatorios, hacer las copias y cuidar el gasto. No hay publicidad, no se venden datos y no se usan para entrenar modelos propios.</p>
+<h2>Por dónde pasan los datos</h2>
+<ul>
+  <li><strong>Telegram:</strong> por ahí llegan y salen todos los mensajes.</li>
+  <li><strong>Anthropic:</strong> su inteligencia artificial lee cada mensaje que se escribe en el chat, menos los comandos. Con él recibe hasta seis mensajes recientes de esa misma persona y lo que haga falta para entender: productos parecidos, el registro que se corrige, las existencias o la lista. No recibe nombres de las personas, salvo que alguien los escriba.</li>
+  <li><strong>Groq:</strong> convierte las notas de voz en texto, cuando esa función está activa. Recibe solo el audio.</li>
+  <li><strong>Google Drive:</strong> guarda las copias, si alguien las conecta.</li>
+</ul>
+<p>Son empresas de fuera de Colombia y cada una tiene su propia política. Anthropic dice que borra lo que recibe a los 30 días o antes, salvo por seguridad o por ley. Groq dice que por defecto no lo conserva, salvo hasta 30 días para revisar fallas o abusos.</p>
+<p>En un grupo, el bot recibe todo lo que se escribe, aunque no sea para él. Por eso conviene un grupo solo para la despensa.</p>
+<h2>Datos de Google</h2>
+<p>El bot pide un solo permiso, <code>drive.file</code>: ver, crear, cambiar y borrar únicamente los archivos que él mismo crea. Con ese permiso hace esto y nada más:</p>
+<ul>
+  <li><strong>Crea</strong> una carpeta y guarda ahí una copia de la despensa cada día.</li>
+  <li><strong>Lee</strong> sus propias copias, para comprobar que llegaron bien y para recuperar los datos si el equipo se daña.</li>
+  <li><strong>Borra</strong> sus propias copias viejas. Deja las de los 14 días más recientes.</li>
+</ul>
+<p>Lo que hay en Google Drive no se le manda a la inteligencia artificial ni a nadie más, y no se usa para otra cosa. El uso de estos datos sigue la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos del usuario de los servicios de API de Google</a>.</p>
+<p>La copia lleva los nombres y los números de Telegram de quienes usan la despensa, y <strong>no va cifrada</strong>: la puede abrir quien entre a esa cuenta de Google. Si quien conectó su Drive sale del grupo, el bot deja de guardar copias ahí.</p>
+<h2>Dónde queda y quién lo ve</h2>
+<ul>
+  <li><strong>En el equipo donde corre el bot.</strong> Los datos de la despensa no van cifrados ahí. Los protege que solo entra quien administra el servicio, que técnicamente puede verlos.</li>
+  <li><strong>En el Drive de quien administra el servicio</strong> queda la configuración: el nombre y el chat de cada casa, quién la administra, lo gastado y los permisos de Drive, cifrados. No lleva lo que hay en las despensas.</li>
+  <li><strong>En la cuenta del bot en Telegram</strong> queda, cifrado, el acceso a esa copia de la configuración. Sirve para que el bot se recupere solo en otro equipo.</li>
+</ul>
+<p>Los permisos de Drive se cifran con AES-256. Las conexiones con Telegram, Google, Anthropic y Groq van cifradas.</p>
+<h2>Cuánto tiempo</h2>
+<p>Los datos de una despensa quedan mientras exista. Sacar al bot del grupo no los borra: hay que pedirlo. Las copias de Drive duran como dice arriba, y las que haya al desconectarlo se quedan en ese Drive.</p>
+<h2>Cómo desconectar Google Drive</h2>
+<ol>
+  <li>Escribe <code>/drive quitar</code> en el chat. El bot olvida el permiso y deja de guardar copias.</li>
+  <li>Para quitarle el acceso del todo, entra a tu cuenta de Google, en Seguridad, y retira la conexión con esta app.</li>
+  <li>Borra la carpeta "Despensa - copias" de tu Drive si no quieres conservarla. Puede llamarse "Despensa - copias de prueba".</li>
+</ol>
+<h2>Tus derechos y cómo pedir que se borre</h2>
+<p>Puedes pedir ver, corregir o borrar tus datos, retirar tu autorización y preguntar cómo se usan. Escribe a ing.edgardobolivar+soportedespensa@gmail.com desde donde podamos comprobar que eres tú o que administras la casa. Respondemos en los plazos de la Ley 1581 de 2012: 10 días hábiles para consultas y 15 para reclamos.</p>
+<p>El borrado lo hace a mano quien administra el servicio, y es de la despensa completa. Si solo quieres quitar tus datos de una despensa que otros siguen usando, dilo y se revisa contigo. De lo borrado queda el gasto de cada mes con un número interno, y puede seguir hasta 14 días en las copias de la configuración. Si hay respaldos hechos a mano, también se borran de ahí.</p>
+<p>Si no quedas conforme, puedes acudir a la Superintendencia de Industria y Comercio.</p>
+<h2>Menores de edad</h2>
+<p>El bot no pregunta la edad. Está pensado para que lo administre una persona adulta, que decide quién más de la casa lo usa.</p>
+<h2>Cambios</h2>
+<p>Si esta política cambia, se publica aquí con la nueva fecha.</p>
+<p><a href="index.html">Inicio</a> · <a href="condiciones.html">Condiciones de uso</a></p>
+</body>
+</html>
